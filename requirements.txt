@@ -1,4 +1,4 @@
 streamlit
-pulp
-matplotlib
+pulp==2.9.0
 numpy
+matplotlib
